@@ -1,20 +1,20 @@
 class Beta < Formula
   desc "Workstation CLI for KatlOS"
   homepage "https://github.com/katl-dev/katl"
-  version "2027.1.1"
+  version "2027.1.2"
   license "MIT"
   conflicts_with "katl-dev/katlctl/stable", because: "both install katlctl"
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/katl-dev/katl/releases/download/v2027.1.1/katlctl-2027.1.1-linux-amd64"
-    sha256 "6a4f26bd41b0a60a9b7d59a1393707806605e3d9912398760053adc0ec9c206b"
+    url "https://github.com/katl-dev/katl/releases/download/v2027.1.2/katlctl-2027.1.2-linux-amd64"
+    sha256 "07b7a5b78d8c41a3b115249609bafe64c75276c71b307b9a4801e6175bcd8001"
   end
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/katl-dev/katl/releases/download/v2027.1.1/katlctl-2027.1.1-darwin-arm64"
-    sha256 "c7e9fe32b919f6606b2bcad0076401addb8c62d79364ec215ce23ca3a9eda03b"
+    url "https://github.com/katl-dev/katl/releases/download/v2027.1.2/katlctl-2027.1.2-darwin-arm64"
+    sha256 "48b15c551a851a6f9edec2928d6ef7897adddb0b4448c858ed40556743bafcc1"
   end
 
   def install
